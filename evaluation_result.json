@@ -1,0 +1,379 @@
+{
+  "items": [
+    {
+      "product_id": "airconditioner_001",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "airconditioner_002",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "airconditioner_003",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "airconditioner_004",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "airconditioner_005",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "airconditioner_006",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "airconditioner_007",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "airconditioner_008",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "airconditioner_009",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "airconditioner_010",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "airconditioner_011",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "airconditioner_012",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "airconditioner_013",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "airconditioner_014",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "airconditioner_015",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "airconditioner_016",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "airconditioner_017",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "airconditioner_018",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "airconditioner_019",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "airconditioner_020",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "airconditioner_021",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "airconditioner_022",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "airconditioner_023",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "airconditioner_024",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "airconditioner_025",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "refrigerator_001",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "refrigerator_002",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "refrigerator_003",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "refrigerator_004",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "refrigerator_005",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "refrigerator_006",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "refrigerator_007",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "refrigerator_008",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "refrigerator_009",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "refrigerator_010",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "refrigerator_011",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "refrigerator_012",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "refrigerator_013",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "refrigerator_014",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "refrigerator_015",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "refrigerator_016",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "refrigerator_017",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "refrigerator_018",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "refrigerator_019",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "refrigerator_020",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "refrigerator_021",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "refrigerator_022",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "refrigerator_023",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "refrigerator_024",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "refrigerator_025",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "washer_001",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "washer_002",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "washer_003",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "washer_004",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "washer_005",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "washer_006",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "washer_007",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "washer_008",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "washer_009",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "washer_010",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "washer_011",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "washer_012",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "washer_013",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "washer_014",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "washer_015",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "washer_016",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "washer_017",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "washer_018",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "washer_019",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "washer_020",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "washer_021",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "washer_022",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "washer_023",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "washer_024",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    },
+    {
+      "product_id": "washer_025",
+      "skipped": true,
+      "reason": "operation_history missing or empty"
+    }
+  ]
+}
