@@ -10,7 +10,7 @@ from typing import Any, Dict, List, Optional, Tuple, Union
 ###############################################################################
 # evaluate_op_history_summarization.py
 #
-# Evaluates LLM-generated summaries (stored in `op_history_qwen.json` under
+# Evaluates LLM-generated summaries (stored in `op_history_gausso.json` under
 # `llm_response`) for appliance operation histories across six criteria:
 # 1) Format compliance (binary)
 # 2) Content completeness (0..N with component details)
@@ -28,7 +28,7 @@ from typing import Any, Dict, List, Optional, Tuple, Union
 #
 # CLI:
 #   python evaluate_op_history_summarization.py \
-#       --input op_history_qwen.json \
+#       --input op_history_gausso.json \
 #       --analytics analytics_amazon.json \
 #       --output evaluation_result_op_history.json \
 #       --limit 0
@@ -654,6 +654,8 @@ def extract_model_responses_en(llm_response: Any) -> Dict[str, str]:
         "llama_response": "llama",
         "gemma_response": "gemma",
         "qwen_response": "qwen",
+        "gauss_response": "gauss",
+        "gausso_response": "gausso",
     }
 
     for k, short in key_map.items():
@@ -848,7 +850,7 @@ def evaluate_ranking(product_id: str, operation_history: Any, model_to_summary: 
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Evaluate LLM summaries for appliance operation histories.")
-    parser.add_argument("--input", default="op_history_qwen.json", help="Input JSON file containing llm_response per product")
+    parser.add_argument("--input", default="op_history_gausso.json", help="Input JSON file containing llm_response per product")
     parser.add_argument("--analytics", default="analytics_amazon.json", help="Optional analytics/original data JSON for fallback raw history")
     parser.add_argument("--output", default="evaluation_result_op_history.json", help="Path to write evaluation results JSON")
     parser.add_argument("--limit", type=int, default=0, help="Limit number of products to evaluate (0=all)")

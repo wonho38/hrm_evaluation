@@ -81,7 +81,7 @@ def summarize_diagnosis_reference(entries: List[Dict[str, Any]]) -> Dict[str, An
 
 
 def extract_model_summaries(llm_response: Any) -> Dict[str, str]:
-    """Return map of six model keys to their analytics_response.response_en texts.
+    """Return map of 8 model keys to their analytics_response.response_en texts.
 
     Expected keys under llm_response: original_response, openai_response, gemma_response,
     llama_response, qwen_response, amazon_response.
@@ -97,6 +97,8 @@ def extract_model_summaries(llm_response: Any) -> Dict[str, str]:
         "llama_response": "llama",
         "qwen_response": "qwen",
         "amazon_response": "amazon",
+        "gauss_response": "gauss",
+        "gausso_response": "gausso",
     }
     for k, short in key_map.items():
         payload = llm_response.get(k)
@@ -145,7 +147,7 @@ def get_bedrock_client(region: Optional[str] = None):
 
 LLM_RANK_DX_SYSTEM_PROMPT = (
     "You are a professional evaluator of appliance diagnosis summaries. Use ENGLISH ONLY in all outputs. Do NOT include any Korean or non-English text. "
-    "Given the reference diagnosis lists and six English summaries (response_en), compare and rank them focusing on: "
+    "Given the reference diagnosis lists and the provided English summaries (response_en), compare and rank them focusing on: "
     "1) Factual Accuracy: compute precision, recall, and F1 for inclusion of core facts (diagnosis codes, results, causes, resolutions) relative to the reference. "
     "Check code-to-meaning mapping, and estimate hallucination rate (proportion of claims not supported by the reference). "
     "2) Coverage: verify presence of required sections (Problem detection, Causes, Remote resolution possibility, Solutions, Potential damages). "
@@ -186,7 +188,7 @@ def build_rank_dx_user_prompt(
 
 LLM_RANK_READ_SYSTEM_PROMPT = (
     "You are a writing quality evaluator. Use ENGLISH ONLY in all outputs. Do NOT include any Korean or non-English text. "
-    "Given six English summaries (response_en), compare and rank them on READABILITY using three dimensions: "
+    "Given the provided English summaries (response_en), compare and rank them on READABILITY using three dimensions: "
     "1) Conciseness & Redundancy: information density without unnecessary repetition; estimate repetition rate. "
     "2) Language Quality: clarity for non-experts, clean sentence structure, bulleting/sectioning quality, readability (you may estimate FK-score qualitatively). "
     "3) Consistency: conclusion aligns with details; causes logically connect to proposed solutions. "
@@ -444,12 +446,12 @@ def main() -> None:
     )
     parser.add_argument(
         "--input",
-        default="analytics_amazon.json",
+        default="analytics_gausso.json",
         help="Input analytics JSON with diagnosisLists and llm_response",
     )
     parser.add_argument(
         "--output",
-        default="evaluation_result_diagnosis_summarization.json",
+        default="evaluation_result_diagnosis.json",
         help="Path to write ranking results JSON",
     )
     parser.add_argument("--limit", type=int, default=0, help="Limit number of items (0=all)")
